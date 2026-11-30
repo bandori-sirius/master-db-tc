@@ -1,8 +1,8 @@
 {
-  "resourceVersion": "1.2.0.100.b79e3879",
+  "resourceVersion": "1.2.0.102.4b67831e",
   "platforms": {
     "Android": {
-      "catalog": "Android/catalog_1.2.0.100.b79e3879_zh-Hant.bin",
+      "catalog": "Android/catalog_1.2.0.102.4b67831e_zh-Hant.bin",
       "assets": [
         {
           "internalId": "https://dummy.net/asset/Android/adv-chat-data_assets_adv-chat-data-001_tomorieverything_1ceb474fdf1d0897ed52095688a696dc.bundle",
@@ -80951,16 +80951,16 @@
           "size": 1746
         },
         {
-          "internalId": "https://dummy.net/asset/Android/loginbonus_assets_loginbonus_sprite_1000000002_5b7313ff3f4c3775b19d99477c2f5100.bundle",
-          "hash": "5b7313ff3f4c3775b19d99477c2f5100",
-          "crc": 1949276019,
-          "size": 845639
+          "internalId": "https://dummy.net/asset/Android/loginbonus_assets_loginbonus_sprite_1000000002_b77e9a1fc4baee89f71905d9f42a643e.bundle",
+          "hash": "b77e9a1fc4baee89f71905d9f42a643e",
+          "crc": 2663078875,
+          "size": 846446
         },
         {
-          "internalId": "https://dummy.net/asset/Android/loginbonus_assets_loginbonus_sprite_1000000002_sprite_meta_data_9ebf459044105aeffaa5f184ec5cb16c.bundle",
-          "hash": "9ebf459044105aeffaa5f184ec5cb16c",
-          "crc": 4153454950,
-          "size": 1767
+          "internalId": "https://dummy.net/asset/Android/loginbonus_assets_loginbonus_sprite_1000000002_sprite_meta_data_49589253d0aa6ca9bed38bb3456afeb1.bundle",
+          "hash": "49589253d0aa6ca9bed38bb3456afeb1",
+          "crc": 410353673,
+          "size": 1786
         },
         {
           "internalId": "https://dummy.net/asset/Android/loginbonus_assets_loginbonus_sprite_loginbonus_00002_051d7c916d51956336eb0f0c24eb0ed9.bundle",
@@ -80975,9 +80975,9 @@
           "size": 819014
         },
         {
-          "internalId": "https://dummy.net/asset/Android/loginbonus_assets_loginbonus_sprite_loginbonus_00004_f0dbd9b4b68ce2484455802f984a874f.bundle",
-          "hash": "f0dbd9b4b68ce2484455802f984a874f",
-          "crc": 3185960257,
+          "internalId": "https://dummy.net/asset/Android/loginbonus_assets_loginbonus_sprite_loginbonus_00004_dd6c226578fe73b02f8c6d23b15e808e.bundle",
+          "hash": "dd6c226578fe73b02f8c6d23b15e808e",
+          "crc": 1409827232,
           "size": 515591
         },
         {
@@ -96588,7 +96588,7 @@
         },
         {
           "internalId": "{UnityEngine.AddressableAssets.Addressables.RuntimePath}/Android/embbuildtempanchor_assets_all.bundle",
-          "hash": "1bac810756ef3528355edb1571b9d2b1",
+          "hash": "51487bff125a8cdd3fe5714607d15e4d",
           "crc": 0,
           "size": 83684
         },
@@ -96769,7 +96769,7 @@
       ]
     },
     "iOS": {
-      "catalog": "iOS/catalog_1.2.0.100.b79e3879_zh-Hant.bin",
+      "catalog": "iOS/catalog_1.2.0.102.4b67831e_zh-Hant.bin",
       "assets": [
         {
           "internalId": "https://dummy.net/asset/iOS/adv-chat-data_assets_adv-chat-data-001_tomorieverything_f90b64a4fb592c0fc18e00335775cf71.bundle",
@@ -177724,16 +177724,16 @@
           "size": 1745
         },
         {
-          "internalId": "https://dummy.net/asset/iOS/loginbonus_assets_loginbonus_sprite_1000000002_5e373160d3c8442612efe94809df67bc.bundle",
-          "hash": "5e373160d3c8442612efe94809df67bc",
-          "crc": 1955040411,
-          "size": 845639
+          "internalId": "https://dummy.net/asset/iOS/loginbonus_assets_loginbonus_sprite_1000000002_84ad6e1e6281850a788d15b321c9a148.bundle",
+          "hash": "84ad6e1e6281850a788d15b321c9a148",
+          "crc": 2975969102,
+          "size": 846446
         },
         {
-          "internalId": "https://dummy.net/asset/iOS/loginbonus_assets_loginbonus_sprite_1000000002_sprite_meta_data_8f752afa3ffafcacee8acc85b9a126d3.bundle",
-          "hash": "8f752afa3ffafcacee8acc85b9a126d3",
-          "crc": 814748283,
-          "size": 1765
+          "internalId": "https://dummy.net/asset/iOS/loginbonus_assets_loginbonus_sprite_1000000002_sprite_meta_data_57c060f2da9138d8f5016dc8e2baa70b.bundle",
+          "hash": "57c060f2da9138d8f5016dc8e2baa70b",
+          "crc": 706283438,
+          "size": 1784
         },
         {
           "internalId": "https://dummy.net/asset/iOS/loginbonus_assets_loginbonus_sprite_loginbonus_00002_512344af43f83a3942977f8191a4aa42.bundle",
@@ -177748,9 +177748,9 @@
           "size": 819014
         },
         {
-          "internalId": "https://dummy.net/asset/iOS/loginbonus_assets_loginbonus_sprite_loginbonus_00004_e5079b353341966b1a03f0a4aab7061e.bundle",
-          "hash": "e5079b353341966b1a03f0a4aab7061e",
-          "crc": 1156013603,
+          "internalId": "https://dummy.net/asset/iOS/loginbonus_assets_loginbonus_sprite_loginbonus_00004_bad9bfd4ca1f756ec4d42f9db9180bff.bundle",
+          "hash": "bad9bfd4ca1f756ec4d42f9db9180bff",
+          "crc": 1382119257,
           "size": 515591
         },
         {
@@ -193361,9 +193361,9 @@
         },
         {
           "internalId": "{UnityEngine.AddressableAssets.Addressables.RuntimePath}/iOS/embbuildtempanchor_assets_all.bundle",
-          "hash": "f0af63822359c3879123ce1d3aa1bff5",
+          "hash": "dda0f16cd0b5532471b4890e549723a5",
           "crc": 0,
-          "size": 85631
+          "size": 85545
         },
         {
           "internalId": "{UnityEngine.AddressableAssets.Addressables.RuntimePath}/iOS/embfont_assets_font-a-otf-shingopr6n-regular-splash.bundle",
