@@ -1,8 +1,8 @@
 {
-  "resourceVersion": "1.3.0.100.d9f7d3ec",
+  "resourceVersion": "1.3.0.102.2f6b8331",
   "platforms": {
     "Android": {
-      "catalog": "Android/catalog_1.3.0.100.d9f7d3ec_zh-Hant.bin",
+      "catalog": "Android/catalog_1.3.0.102.2f6b8331_zh-Hant.bin",
       "assets": [
         {
           "internalId": "https://dummy.net/asset/Android/adv-chat-data_assets_adv-chat-data-001_tomorieverything_1ceb474fdf1d0897ed52095688a696dc.bundle",
@@ -47213,10 +47213,10 @@
           "size": 948100
         },
         {
-          "internalId": "https://dummy.net/asset/Android/biliui-bilichatatlas_assets_biliui_bilichatatlas_chatthemeskinatlas_mewtype_522f1253af07ee6a92ff3b8794f21f36.bundle",
-          "hash": "522f1253af07ee6a92ff3b8794f21f36",
-          "crc": 2996726163,
-          "size": 383000
+          "internalId": "https://dummy.net/asset/Android/biliui-bilichatatlas_assets_biliui_bilichatatlas_chatthemeskinatlas_mewtype_796a9c815ed17def08de00bb9ad81f85.bundle",
+          "hash": "796a9c815ed17def08de00bb9ad81f85",
+          "crc": 1236953259,
+          "size": 382973
         },
         {
           "internalId": "https://dummy.net/asset/Android/biliui-bilichatatlas_assets_biliui_bilichatatlas_chatthemeskinatlas_millsage_005e90f5b81fe56c701da435848be9d4.bundle",
@@ -47225,10 +47225,10 @@
           "size": 1168965
         },
         {
-          "internalId": "https://dummy.net/asset/Android/biliui-bilichatatlas_assets_biliui_bilichatatlas_chatthemeskinatlas_mujica_8e7a8932e5fc3515688c2f6475204ab8.bundle",
-          "hash": "8e7a8932e5fc3515688c2f6475204ab8",
-          "crc": 2167154569,
-          "size": 1240518
+          "internalId": "https://dummy.net/asset/Android/biliui-bilichatatlas_assets_biliui_bilichatatlas_chatthemeskinatlas_mujica_fbfc53bf19d77ba6b9fe0644bd832b56.bundle",
+          "hash": "fbfc53bf19d77ba6b9fe0644bd832b56",
+          "crc": 4040308444,
+          "size": 1240107
         },
         {
           "internalId": "https://dummy.net/asset/Android/biliui-bilichatatlas_assets_biliui_bilichatatlas_chatthemeskinatlas_mygo_e0ca9097325efc6f60297625ce13866e.bundle",
@@ -82421,9 +82421,9 @@
           "size": 819014
         },
         {
-          "internalId": "https://dummy.net/asset/Android/loginbonus_assets_loginbonus_sprite_loginbonus_00004_6c46c530cdbe81aaf4cc446fea565aaf.bundle",
-          "hash": "6c46c530cdbe81aaf4cc446fea565aaf",
-          "crc": 3856337295,
+          "internalId": "https://dummy.net/asset/Android/loginbonus_assets_loginbonus_sprite_loginbonus_00004_d7e6e06725160053c7c7c8396ba76376.bundle",
+          "hash": "d7e6e06725160053c7c7c8396ba76376",
+          "crc": 2961432358,
           "size": 515591
         },
         {
@@ -83195,16 +83195,16 @@
           "size": 4208384
         },
         {
-          "internalId": "https://dummy.net/asset/Android/membercard_assets_membercard/87/movie/anime_part1_9b7cd972ed192aede63d437c99b08678",
-          "hash": "9b7cd972ed192aede63d437c99b08678",
+          "internalId": "https://dummy.net/asset/Android/membercard_assets_membercard/87/movie/anime_part1_e7406670e4b5108011af13107ac334dc",
+          "hash": "e7406670e4b5108011af13107ac334dc",
           "crc": 0,
-          "size": 1257536
+          "size": 1262208
         },
         {
-          "internalId": "https://dummy.net/asset/Android/membercard_assets_membercard/87/movie/anime_part2_e98f20abc3f98dc03b3ed7d098100fb2",
-          "hash": "e98f20abc3f98dc03b3ed7d098100fb2",
+          "internalId": "https://dummy.net/asset/Android/membercard_assets_membercard/87/movie/anime_part2_4c1c34e01f1abd74c4b696443d91ac5d",
+          "hash": "4c1c34e01f1abd74c4b696443d91ac5d",
           "crc": 0,
-          "size": 579104
+          "size": 581984
         },
         {
           "internalId": "https://dummy.net/asset/Android/membercard_assets_membercard/87/movie/live2d_in_3148e246b222fad5d471eccb0bc611dc",
@@ -87299,15 +87299,15 @@
           "size": 1198758
         },
         {
-          "internalId": "https://dummy.net/asset/Android/membercard_assets_membercard_87_member_character_4ea3b1cdafdec70771148daaf6691514.bundle",
-          "hash": "4ea3b1cdafdec70771148daaf6691514",
-          "crc": 649965390,
-          "size": 854062
+          "internalId": "https://dummy.net/asset/Android/membercard_assets_membercard_87_member_character_5871ec74a08f0bf4700aae62e4fa73aa.bundle",
+          "hash": "5871ec74a08f0bf4700aae62e4fa73aa",
+          "crc": 585779534,
+          "size": 854024
         },
         {
-          "internalId": "https://dummy.net/asset/Android/membercard_assets_membercard_87_member_character_sprite_meta_data_a363306b776c7967875bddd58561fec2.bundle",
-          "hash": "a363306b776c7967875bddd58561fec2",
-          "crc": 2731384012,
+          "internalId": "https://dummy.net/asset/Android/membercard_assets_membercard_87_member_character_sprite_meta_data_d75975cca1242dd99dff3112f2e37d12.bundle",
+          "hash": "d75975cca1242dd99dff3112f2e37d12",
+          "crc": 635810339,
           "size": 1709
         },
         {
@@ -87329,15 +87329,15 @@
           "size": 91845
         },
         {
-          "internalId": "https://dummy.net/asset/Android/membercard_assets_membercard_87_movie_anime_part1_2e1b48726ad5d70742b64f765f21ee9b.bundle",
-          "hash": "2e1b48726ad5d70742b64f765f21ee9b",
-          "crc": 2636424260,
+          "internalId": "https://dummy.net/asset/Android/membercard_assets_membercard_87_movie_anime_part1_16a745651613070de58ce199726dfb97.bundle",
+          "hash": "16a745651613070de58ce199726dfb97",
+          "crc": 2127784833,
           "size": 2521
         },
         {
-          "internalId": "https://dummy.net/asset/Android/membercard_assets_membercard_87_movie_anime_part2_c0608bff8e4d99c4a0ec55e6b479da1c.bundle",
-          "hash": "c0608bff8e4d99c4a0ec55e6b479da1c",
-          "crc": 119717895,
+          "internalId": "https://dummy.net/asset/Android/membercard_assets_membercard_87_movie_anime_part2_ba02721940c965ad5b79aac93de376c5.bundle",
+          "hash": "ba02721940c965ad5b79aac93de376c5",
+          "crc": 1005623214,
           "size": 2520
         },
         {
@@ -93191,10 +93191,10 @@
           "size": 281857
         },
         {
-          "internalId": "https://dummy.net/asset/Android/story_assets_story_banner_chapter_ui_banner_chapter_10_a8292cda225ab54659261cfa43e34924.bundle",
-          "hash": "a8292cda225ab54659261cfa43e34924",
-          "crc": 2554072448,
-          "size": 33323
+          "internalId": "https://dummy.net/asset/Android/story_assets_story_banner_chapter_ui_banner_chapter_10_d3693bd7ca09f8451427ad93336f30ac.bundle",
+          "hash": "d3693bd7ca09f8451427ad93336f30ac",
+          "crc": 388391522,
+          "size": 29794
         },
         {
           "internalId": "https://dummy.net/asset/Android/story_assets_story_banner_chapter_ui_banner_chapter_11_d25a95b8b9af93db285e7f4fa6d780b5.bundle",
@@ -93263,10 +93263,10 @@
           "size": 37281
         },
         {
-          "internalId": "https://dummy.net/asset/Android/story_assets_story_banner_chapter_ui_banner_chapter_9_0f2e4eb48519dab32c73cab21a91f0a8.bundle",
-          "hash": "0f2e4eb48519dab32c73cab21a91f0a8",
-          "crc": 3763062894,
-          "size": 37698
+          "internalId": "https://dummy.net/asset/Android/story_assets_story_banner_chapter_ui_banner_chapter_9_ea7010da9d1ff30b5aa9508bb42b8165.bundle",
+          "hash": "ea7010da9d1ff30b5aa9508bb42b8165",
+          "crc": 2920889650,
+          "size": 37663
         },
         {
           "internalId": "https://dummy.net/asset/Android/story_assets_story_banner_episode_ui_banner_chapter_10_another_1_35788488440a4fac9443a05cbd579fe3.bundle",
@@ -98616,7 +98616,7 @@
         },
         {
           "internalId": "{UnityEngine.AddressableAssets.Addressables.RuntimePath}/Android/embbuildtempanchor_assets_all.bundle",
-          "hash": "827cd726b657fdfa22d51ca04dc8ec38",
+          "hash": "eb8290a632c3b68e9ab11ecf28658036",
           "crc": 0,
           "size": 83408
         },
@@ -98797,7 +98797,7 @@
       ]
     },
     "iOS": {
-      "catalog": "iOS/catalog_1.3.0.100.d9f7d3ec_zh-Hant.bin",
+      "catalog": "iOS/catalog_1.3.0.102.2f6b8331_zh-Hant.bin",
       "assets": [
         {
           "internalId": "https://dummy.net/asset/iOS/adv-chat-data_assets_adv-chat-data-001_tomorieverything_f90b64a4fb592c0fc18e00335775cf71.bundle",
@@ -146008,10 +146008,10 @@
           "size": 948102
         },
         {
-          "internalId": "https://dummy.net/asset/iOS/biliui-bilichatatlas_assets_biliui_bilichatatlas_chatthemeskinatlas_mewtype_d7d590a0275cdf2335ad79ef25dedcea.bundle",
-          "hash": "d7d590a0275cdf2335ad79ef25dedcea",
-          "crc": 2570689731,
-          "size": 383003
+          "internalId": "https://dummy.net/asset/iOS/biliui-bilichatatlas_assets_biliui_bilichatatlas_chatthemeskinatlas_mewtype_59ef560f6f6939a58edeca9173d2aa77.bundle",
+          "hash": "59ef560f6f6939a58edeca9173d2aa77",
+          "crc": 4271634053,
+          "size": 382967
         },
         {
           "internalId": "https://dummy.net/asset/iOS/biliui-bilichatatlas_assets_biliui_bilichatatlas_chatthemeskinatlas_millsage_c8657588256721520f796c5350ea7823.bundle",
@@ -146020,10 +146020,10 @@
           "size": 1168961
         },
         {
-          "internalId": "https://dummy.net/asset/iOS/biliui-bilichatatlas_assets_biliui_bilichatatlas_chatthemeskinatlas_mujica_71f69daa6e7f7eb3977f71af927b6d5a.bundle",
-          "hash": "71f69daa6e7f7eb3977f71af927b6d5a",
-          "crc": 2526969458,
-          "size": 1240512
+          "internalId": "https://dummy.net/asset/iOS/biliui-bilichatatlas_assets_biliui_bilichatatlas_chatthemeskinatlas_mujica_49f07e2077ad091334f35c04c5c88ac3.bundle",
+          "hash": "49f07e2077ad091334f35c04c5c88ac3",
+          "crc": 3364646640,
+          "size": 1240111
         },
         {
           "internalId": "https://dummy.net/asset/iOS/biliui-bilichatatlas_assets_biliui_bilichatatlas_chatthemeskinatlas_mygo_feb879fb471d79b49dcf721207f81f7e.bundle",
@@ -181222,9 +181222,9 @@
           "size": 819014
         },
         {
-          "internalId": "https://dummy.net/asset/iOS/loginbonus_assets_loginbonus_sprite_loginbonus_00004_def0a8c8d0cdc93bb8095882edbf5f76.bundle",
-          "hash": "def0a8c8d0cdc93bb8095882edbf5f76",
-          "crc": 3449174391,
+          "internalId": "https://dummy.net/asset/iOS/loginbonus_assets_loginbonus_sprite_loginbonus_00004_f1ff698be233f8881179a4839bfb65ca.bundle",
+          "hash": "f1ff698be233f8881179a4839bfb65ca",
+          "crc": 1875356471,
           "size": 515591
         },
         {
@@ -181996,16 +181996,16 @@
           "size": 4208384
         },
         {
-          "internalId": "https://dummy.net/asset/iOS/membercard_assets_membercard/87/movie/anime_part1_9b7cd972ed192aede63d437c99b08678",
-          "hash": "9b7cd972ed192aede63d437c99b08678",
+          "internalId": "https://dummy.net/asset/iOS/membercard_assets_membercard/87/movie/anime_part1_e7406670e4b5108011af13107ac334dc",
+          "hash": "e7406670e4b5108011af13107ac334dc",
           "crc": 0,
-          "size": 1257536
+          "size": 1262208
         },
         {
-          "internalId": "https://dummy.net/asset/iOS/membercard_assets_membercard/87/movie/anime_part2_e98f20abc3f98dc03b3ed7d098100fb2",
-          "hash": "e98f20abc3f98dc03b3ed7d098100fb2",
+          "internalId": "https://dummy.net/asset/iOS/membercard_assets_membercard/87/movie/anime_part2_4c1c34e01f1abd74c4b696443d91ac5d",
+          "hash": "4c1c34e01f1abd74c4b696443d91ac5d",
           "crc": 0,
-          "size": 579104
+          "size": 581984
         },
         {
           "internalId": "https://dummy.net/asset/iOS/membercard_assets_membercard/87/movie/live2d_in_3148e246b222fad5d471eccb0bc611dc",
@@ -186100,16 +186100,16 @@
           "size": 1198758
         },
         {
-          "internalId": "https://dummy.net/asset/iOS/membercard_assets_membercard_87_member_character_fec1d965da9ff7e935656c41e7c0c842.bundle",
-          "hash": "fec1d965da9ff7e935656c41e7c0c842",
-          "crc": 3900912808,
-          "size": 854062
+          "internalId": "https://dummy.net/asset/iOS/membercard_assets_membercard_87_member_character_f28e644735f2433793b24f9f3199d508.bundle",
+          "hash": "f28e644735f2433793b24f9f3199d508",
+          "crc": 4291104233,
+          "size": 854024
         },
         {
-          "internalId": "https://dummy.net/asset/iOS/membercard_assets_membercard_87_member_character_sprite_meta_data_ac1960597ea1a4fc85214d47015e7a88.bundle",
-          "hash": "ac1960597ea1a4fc85214d47015e7a88",
-          "crc": 3974759116,
-          "size": 1693
+          "internalId": "https://dummy.net/asset/iOS/membercard_assets_membercard_87_member_character_sprite_meta_data_3463fc1a5a6e6b0f4a028bc872e322ea.bundle",
+          "hash": "3463fc1a5a6e6b0f4a028bc872e322ea",
+          "crc": 1136527249,
+          "size": 1709
         },
         {
           "internalId": "https://dummy.net/asset/iOS/membercard_assets_membercard_87_member_full_a8d03049f30afbfb4774c78826a61547.bundle",
@@ -186130,15 +186130,15 @@
           "size": 91845
         },
         {
-          "internalId": "https://dummy.net/asset/iOS/membercard_assets_membercard_87_movie_anime_part1_4408c7da1acc33dba04067ec0d224123.bundle",
-          "hash": "4408c7da1acc33dba04067ec0d224123",
-          "crc": 1186618389,
+          "internalId": "https://dummy.net/asset/iOS/membercard_assets_membercard_87_movie_anime_part1_e5f14a0eaf978ba53dcc691e731aacac.bundle",
+          "hash": "e5f14a0eaf978ba53dcc691e731aacac",
+          "crc": 1749699166,
           "size": 2521
         },
         {
-          "internalId": "https://dummy.net/asset/iOS/membercard_assets_membercard_87_movie_anime_part2_10d716a4051b89d0ede629d358b80fbe.bundle",
-          "hash": "10d716a4051b89d0ede629d358b80fbe",
-          "crc": 640254381,
+          "internalId": "https://dummy.net/asset/iOS/membercard_assets_membercard_87_movie_anime_part2_9b0e5e86687d3a4981b171cd553f5706.bundle",
+          "hash": "9b0e5e86687d3a4981b171cd553f5706",
+          "crc": 515838264,
           "size": 2520
         },
         {
@@ -191992,10 +191992,10 @@
           "size": 281857
         },
         {
-          "internalId": "https://dummy.net/asset/iOS/story_assets_story_banner_chapter_ui_banner_chapter_10_3a666f41d45f1f44b7fc6462bbfd5e9f.bundle",
-          "hash": "3a666f41d45f1f44b7fc6462bbfd5e9f",
-          "crc": 3167556680,
-          "size": 33323
+          "internalId": "https://dummy.net/asset/iOS/story_assets_story_banner_chapter_ui_banner_chapter_10_d1a009d5fbe562ff1593a64c93198e24.bundle",
+          "hash": "d1a009d5fbe562ff1593a64c93198e24",
+          "crc": 1518225516,
+          "size": 29794
         },
         {
           "internalId": "https://dummy.net/asset/iOS/story_assets_story_banner_chapter_ui_banner_chapter_11_d9a67c9c9f736afc3c06ca8f6b6ff955.bundle",
@@ -192064,10 +192064,10 @@
           "size": 37281
         },
         {
-          "internalId": "https://dummy.net/asset/iOS/story_assets_story_banner_chapter_ui_banner_chapter_9_fc32d8765dbeb0ba7f4a025a26cab323.bundle",
-          "hash": "fc32d8765dbeb0ba7f4a025a26cab323",
-          "crc": 4176193125,
-          "size": 37698
+          "internalId": "https://dummy.net/asset/iOS/story_assets_story_banner_chapter_ui_banner_chapter_9_d876b22deb09dcfae5c9ddec845ec2b9.bundle",
+          "hash": "d876b22deb09dcfae5c9ddec845ec2b9",
+          "crc": 3553721144,
+          "size": 37663
         },
         {
           "internalId": "https://dummy.net/asset/iOS/story_assets_story_banner_episode_ui_banner_chapter_10_another_1_3eb3191fa02f24d8312cb77dd2931bd3.bundle",
@@ -197417,9 +197417,9 @@
         },
         {
           "internalId": "{UnityEngine.AddressableAssets.Addressables.RuntimePath}/iOS/embbuildtempanchor_assets_all.bundle",
-          "hash": "c1cd0117b742de9820d50be4b23a766a",
+          "hash": "2ffeed502be1f3d828bc3669b759a5b9",
           "crc": 0,
-          "size": 85115
+          "size": 85114
         },
         {
           "internalId": "{UnityEngine.AddressableAssets.Addressables.RuntimePath}/iOS/embfont_assets_font-a-otf-shingopr6n-regular-splash.bundle",
